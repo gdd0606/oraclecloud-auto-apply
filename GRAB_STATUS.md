@@ -1,6 +1,6 @@
 # A1 抢机状态
 
-- 更新时间: 2026-11-30 01:54:18 UTC
+- 更新时间: 2026-11-30 11:09:38 UTC
 - 结果: ❌ 本次创建被甲骨文限流（429），已进入退避，退避结束后恢复重试。错误: Warning: To increase security of your API key located at /home/runner/.oci/oci_api_key.pem, append an extra line with 'OCI_API_KEY' at the end. For more information, refer to https://docs.oracle.com/iaas/Content/API/Concepts/apisigningkey.htm. To suppress the warning, set the env variable SUPPRESS_LABEL_WARNING=True
 ServiceError:
 {
@@ -8,12 +8,12 @@ ServiceError:
     "code": "TooManyRequests",
     "logging_tips": "Please run the OCI CLI command using --debug flag to find more debug information.",
     "message": "Too many requests for the tenant",
-    "opc-request-id": "DD610B11F191410B936632C736DCEC38/DE26BC722297CE4F4AD70C6B4B49588A/7255194A99539D0ED0691C5C07600F78",
+    "opc-request-id": "151EAAACCA3D447D999BCBA81AB1DEFE/BE81898CFC3A3AF472590D6B4B4958CB/E78EEA46EF380DD0765523F2C416921E",
     "operation_name": "launch_instance",
     "request_endpoint": "POST https://iaas.ap-osaka-1.oraclecloud.com/20160918/instances",
     "status": 429,
     "target_service": "compute",
-    "timestamp": "2026-11-30T01:54:18.237426+00:00",
+    "timestamp": "2026-11-30T11:09:38.560328+00:00",
     "troubleshooting_tips": "See [https://docs.oracle.com/iaas/Content/API/References/apierrors.htm] for more information about resolving this error. If you are unable to resolve this issue, run this CLI command with --debug option and contact Oracle support and provide them the full error message."
 }
-- 退避: 限流退避中：连续第 1 次 429，本次退避至 2026-11-30 11:52（北京时间）后恢复重试，退避期间不向甲骨文发请求
+- 退避: 限流退避中：连续第 2 次 429，本次退避至 2026-11-30 23:07（北京时间）后恢复重试，退避期间不向甲骨文发请求
