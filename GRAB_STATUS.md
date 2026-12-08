@@ -1,6 +1,6 @@
 # A1 抢机状态
 
-- 更新时间: 2026-12-08 07:01:51 UTC
+- 更新时间: 2026-12-08 19:28:58 UTC
 - 结果: ❌ 本次创建失败，下次重试。错误: Warning: To increase security of your API key located at /home/runner/.oci/oci_api_key.pem, append an extra line with 'OCI_API_KEY' at the end. For more information, refer to https://docs.oracle.com/iaas/Content/API/Concepts/apisigningkey.htm. To suppress the warning, set the env variable SUPPRESS_LABEL_WARNING=True
 ServiceError:
 {
@@ -8,11 +8,11 @@ ServiceError:
     "code": "InternalError",
     "logging_tips": "Please run the OCI CLI command using --debug flag to find more debug information.",
     "message": "Out of host capacity.",
-    "opc-request-id": "9399984A04F9439193F3A18EAB33AB70/FB5B2124AC82BB025EAB176B4B4958DD/D682CE575023D91767138879E1C2A412",
+    "opc-request-id": "DFC77C5AF94A4F12ABE5EB202DCAF91C/957C5455ACAF61AD795A186B4B49587E/D1DC362EE6F5F0932149655473375971",
     "operation_name": "launch_instance",
     "request_endpoint": "POST https://iaas.ap-osaka-1.oraclecloud.com/20160918/instances",
     "status": 500,
     "target_service": "compute",
-    "timestamp": "2026-12-08T07:01:51.193272+00:00",
+    "timestamp": "2026-12-08T19:28:58.226603+00:00",
     "troubleshooting_tips": "See [https://docs.oracle.com/iaas/Content/API/References/apierrors.htm] for more information about resolving this error. If you are unable to resolve this issue, run this CLI command with --debug option and contact Oracle support and provide them the full error message."
 }
