@@ -1,6 +1,6 @@
 {
-  "backoff_until_epoch": 1797036893,
-  "consecutive_429": 3,
-  "note": "限流退避中：连续第 3 次 429，本次退避至 2026-12-12 08:54（北京时间）后恢复重试，退避期间不向甲骨文发请求",
-  "updated_utc": "2026-12-11 16:56:39 UTC"
+  "backoff_until_epoch": 0,
+  "consecutive_429": 0,
+  "note": "",
+  "updated_utc": "2026-12-12 08:38:26 UTC"
 }
