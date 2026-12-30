@@ -1,18 +1,19 @@
 # A1 抢机状态
 
-- 更新时间: 2026-12-29 23:53:31 UTC
-- 结果: ❌ 本次创建失败，下次重试。错误: Warning: To increase security of your API key located at /home/runner/.oci/oci_api_key.pem, append an extra line with 'OCI_API_KEY' at the end. For more information, refer to https://docs.oracle.com/iaas/Content/API/Concepts/apisigningkey.htm. To suppress the warning, set the env variable SUPPRESS_LABEL_WARNING=True
+- 更新时间: 2026-12-30 05:06:40 UTC
+- 结果: ❌ 本次创建被甲骨文限流（429），已进入退避，退避结束后恢复重试。错误: Warning: To increase security of your API key located at /home/runner/.oci/oci_api_key.pem, append an extra line with 'OCI_API_KEY' at the end. For more information, refer to https://docs.oracle.com/iaas/Content/API/Concepts/apisigningkey.htm. To suppress the warning, set the env variable SUPPRESS_LABEL_WARNING=True
 ServiceError:
 {
     "client_version": "Oracle-PythonSDK/2.184.1, Oracle-PythonCLI/3.90.2",
-    "code": "InternalError",
+    "code": "TooManyRequests",
     "logging_tips": "Please run the OCI CLI command using --debug flag to find more debug information.",
-    "message": "Out of host capacity.",
-    "opc-request-id": "64899D1C9DB642D19C76C7A25FA3BBAF/0804E14B41333EB0FB47346B4B49581F/C0ABE8B9414E6D1D44DF37F409ADABAE",
+    "message": "Too many requests for the tenant",
+    "opc-request-id": "7B7D7A93943344EE85ED74D24C8954A8/6DD9BA26567B87EE6091346B4B4958AD/7CE0861FE6BE335CE6024DB821856E01",
     "operation_name": "launch_instance",
     "request_endpoint": "POST https://iaas.ap-osaka-1.oraclecloud.com/20160918/instances",
-    "status": 500,
+    "status": 429,
     "target_service": "compute",
-    "timestamp": "2026-12-29T23:53:31.820299+00:00",
+    "timestamp": "2026-12-30T05:06:40.678735+00:00",
     "troubleshooting_tips": "See [https://docs.oracle.com/iaas/Content/API/References/apierrors.htm] for more information about resolving this error. If you are unable to resolve this issue, run this CLI command with --debug option and contact Oracle support and provide them the full error message."
 }
+- 退避: 限流退避中：连续第 1 次 429，本次退避至 2026-12-30 15:04（北京时间）后恢复重试，退避期间不向甲骨文发请求
